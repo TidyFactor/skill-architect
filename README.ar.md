@@ -14,6 +14,7 @@
 [![درجة النزاهة](https://img.shields.io/badge/integrity-100%25%20Pass-brightgreen.svg)](#-حزمة-التحقق-والتأكد-الحتمي-من-النزاهة)
 [![المنظومة](https://img.shields.io/badge/ecosystem-TidyFactor-orange.svg)](https://tidyfactor.com)
 [![الشريك](https://img.shields.io/badge/partner-Alwkala-indigo.svg)](https://alwkala.com)
+[![الثقة والتقييم](https://img.shields.io/badge/Trust-Card%20%26%20Benchmark-10b981.svg)](BENCHMARK.md)
 
 </div>
 
