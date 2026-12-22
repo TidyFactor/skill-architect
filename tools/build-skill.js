@@ -125,6 +125,10 @@ function syncToTargetLocation(targetDir) {
       // If external target parent does not exist in current OS environment, skip gracefully
       return false;
     }
+    if (fs.existsSync(targetDir) && fs.lstatSync(targetDir).isSymbolicLink()) {
+      log(`skipping active NTFS Junction -> SSOT: ${targetDir}`);
+      return true;
+    }
     log(`synchronizing to target location: ${targetDir}`);
     rmrf(targetDir);
     fs.mkdirSync(targetDir, { recursive: true });
