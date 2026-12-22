@@ -12,6 +12,7 @@
 [![Integrity Score](https://img.shields.io/badge/integrity-100%25%20Pass-brightgreen.svg)](#-tooling--integrity-validation-suite)
 [![Ecosystem](https://img.shields.io/badge/ecosystem-TidyFactor-orange.svg)](https://tidyfactor.com)
 [![Partner](https://img.shields.io/badge/partner-Alwkala-indigo.svg)](https://alwkala.com)
+[![Trust & Benchmark](https://img.shields.io/badge/Trust-Card%20%26%20Benchmark-10b981.svg)](BENCHMARK.md)
 
 </div>
 
